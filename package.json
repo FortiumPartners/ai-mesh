@@ -98,5 +98,8 @@
     "darwin",
     "linux",
     "win32"
-  ]
+  ],
+  "overrides": {
+    "serialize-javascript": "^7.1.4"
+  }
 }
